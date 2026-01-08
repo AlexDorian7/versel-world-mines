@@ -1,0 +1,46 @@
+emerald_pickaxe:
+  ingredients:
+    0:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4556
+      id: minecraft:emerald
+      count: 1
+      schema_version: 1
+    1:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4556
+      id: minecraft:emerald
+      count: 1
+      schema_version: 1
+    2:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4556
+      id: minecraft:emerald
+      count: 1
+      schema_version: 1
+    4:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4556
+      id: minecraft:stick
+      count: 1
+      schema_version: 1
+    7:
+      ==: org.bukkit.inventory.ItemStack
+      DataVersion: 4556
+      id: minecraft:stick
+      count: 1
+      schema_version: 1
+  result:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4556
+    id: minecraft:prismarine_shard
+    count: 1
+    components:
+      minecraft:item_model: '"versel:emerald_pickaxe"'
+      minecraft:max_stack_size: '1'
+      minecraft:max_damage: '1024'
+      minecraft:custom_name: '{color:"#3FFF3F",italic:0b,text:"Emerald Pickaxe"}'
+      minecraft:repairable: '{items:"minecraft:emerald"}'
+      minecraft:damage: '0'
+      minecraft:tool: '{default_mining_speed:10.0f,rules:[{blocks:"#minecraft:mineable/pickaxe",correct_for_drops:1b}]}'
+    schema_version: 1

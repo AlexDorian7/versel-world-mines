@@ -1,0 +1,37 @@
+name: VerselMines
+version: '1.0-SNAPSHOT'
+main: studios.versel.verselMines.VerselMines
+api-version: '1.21.10'
+dependencies:
+  server:
+    FastAsyncWorldEdit:
+      load: BEFORE
+      required: true
+    Vault:
+      load: BEFORE
+      required: true
+    packetevents:
+      load: BEFORE
+      required: true
+    LibsDisguises:
+      load: BEFORE
+      required: true
+permissions:
+  verselmines.mine.generate:
+    description: "Allows use of the /mine generate command"
+    default: op
+  verselmines.mine.reload:
+    description: "Allows use of the mine reload command"
+    default: op
+  verselmines.autocollect:
+    description: "Auto collect drops from breaking mine blocks"
+    default: true
+  verselmines.showHardnessPercent:
+    description: "Allows you to see the hardness percent"
+    default: op
+  verselmines.bypassBreakRestrictions:
+    description: "Allows you to break any mine block"
+    default: op
+  verselmines.bypassReplaceRestrictions:
+    description: "Prevents mine from replacing blocks"
+    default: op

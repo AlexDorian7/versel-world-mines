@@ -1,0 +1,32 @@
+mine:
+  id: example_mine
+  name: Example Mine
+  minBound:
+    ==: org.bukkit.Location
+    world: world
+    x: 0.0
+    y: 63.0
+    z: 0.0
+    pitch: 0.0
+    yaw: 0.0
+  maxBound:
+    ==: org.bukkit.Location
+    world: world
+    x: 10.0
+    y: 100.0
+    z: 10.0
+    pitch: 0.0
+    yaw: 0.0
+  world: world
+  minHardness: 0
+  maxHardness: 5
+  onlyMineValidBlocks: false
+  replacer: AIR
+  teleport: true
+  blocks:
+    - STONE 40
+    - COAL_ORE 5
+  blockHardnessMultipliers:
+    COAL_ORE: 0.1
+  customLootTables:
+    COAL_ORE: minecraft:chests/trial_chambers/reward_ominous_unique
